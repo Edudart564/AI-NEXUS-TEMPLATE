@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI NEXUS | Intelligent Automation Agency</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-glow"></div>
+
+    <nav
+      class="flex justify-between items-center p-6 max-w-7xl mx-auto relative z-10"
+    >
+      <div class="text-2xl font-black tracking-tighter uppercase">
+        AI<span class="neon-text">Nexus</span>
+      </div>
+      <div
+        class="hidden md:flex gap-8 text-xs uppercase tracking-[0.2em] text-gray-400"
+      >
+        <a href="#solutions" class="hover:text-cyan-400 transition"
+          >Solutions</a
+        >
+        <a href="#brain" class="hover:text-cyan-400 transition">The Brain</a>
+        <a href="#contact" class="hover:text-cyan-400 transition">Contact</a>
+      </div>
+      <a
+        href="#contact"
+        class="gradient-btn px-6 py-2 rounded-full font-bold text-black text-xs uppercase tracking-widest"
+      >
+        Hire Now
+      </a>
+    </nav>
+
+    <header id="solutions" class="pt-24 pb-12 text-center px-4 relative z-10">
+      <h1
+        class="text-5xl md:text-8xl font-black mb-6 leading-tight"
+        data-aos="zoom-in"
+      >
+        AUTOMATE <br />
+        OR BE LEFT <span class="neon-text">BEHIND.</span>
+      </h1>
+      <p
+        class="text-gray-400 max-w-2xl mx-auto text-lg mb-10"
+        data-aos="fade-up"
+        data-aos-delay="200"
+      >
+        We integrate cutting-edge AI into your workflow to reduce costs by up to
+        70% and eliminate repetitive tasks.
+      </p>
+    </header>
+
+    <section id="brain" class="max-w-7xl mx-auto py-24 px-4 relative z-10">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-3xl font-bold uppercase tracking-widest italic">
+          01. Inside the <span class="neon-text">Brain_</span>
+        </h2>
+      </div>
+
+      <div class="flex flex-col md:flex-row items-center gap-6">
+        <div class="glass-card p-8 flex-1" data-aos="fade-right">
+          <h4 class="text-cyan-400 font-bold mb-2 uppercase text-sm">Input</h4>
+          <p class="text-gray-300">
+            Unstructured data (Emails, Chats, Documents) enters the system.
+          </p>
+        </div>
+        <div class="text-2xl text-gray-700 hidden md:block">→</div>
+        <div
+          class="glass-card p-10 flex-1 border-2 border-cyan-500/30 shadow-[0_0_30px_rgba(0,242,254,0.1)]"
+          data-aos="zoom-in"
+        >
+          <h4 class="text-purple-400 font-bold mb-2 uppercase text-sm">
+            AI Engine
+          </h4>
+          <p class="text-gray-300">
+            Real-time processing with GPT-4 and custom-trained models.
+          </p>
+        </div>
+        <div class="text-2xl text-gray-700 hidden md:block">→</div>
+        <div class="glass-card p-8 flex-1" data-aos="fade-left">
+          <h4 class="text-green-400 font-bold mb-2 uppercase text-sm">
+            Output
+          </h4>
+          <p class="text-gray-300">
+            Actions executed, CRM updated, and customer response finalized.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="max-w-4xl mx-auto py-24 px-4 relative z-10">
+      <div class="glass-card p-12 relative overflow-hidden" data-aos="fade-up">
+        <div class="relative z-10">
+          <h3 class="text-3xl font-bold mb-2">START AI DIAGNOSTIC</h3>
+          <p class="text-gray-400 mb-8 uppercase text-xs tracking-widest">
+            Fill in the details for a technical consultation
+          </p>
+
+          <form id="ai-form" class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-2">
+                <label class="text-[10px] uppercase text-cyan-400 font-bold"
+                  >Operator Name</label
+                >
+                <input
+                  type="text"
+                  placeholder="Ex: John Doe"
+                  class="w-full bg-black/50 border border-white/10 p-4 rounded-lg focus:border-cyan-400 outline-none transition text-white"
+                />
+              </div>
+              <div class="space-y-2">
+                <label class="text-[10px] uppercase text-cyan-400 font-bold"
+                  >Business Email</label
+                >
+                <input
+                  type="email"
+                  placeholder="john@company.com"
+                  class="w-full bg-black/50 border border-white/10 p-4 rounded-lg focus:border-cyan-400 outline-none transition text-white"
+                />
+              </div>
+            </div>
+            <div class="space-y-2">
+              <label class="text-[10px] uppercase text-cyan-400 font-bold"
+                >Describe your current bottleneck</label
+              >
+              <textarea
+                rows="4"
+                placeholder="Ex: I spend 4 hours a day responding to support emails..."
+                class="w-full bg-black/50 border border-white/10 p-4 rounded-lg focus:border-cyan-400 outline-none transition text-white"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="w-full gradient-btn py-5 rounded-lg font-black text-black uppercase tracking-widest hover:scale-[1.02] transition"
+            >
+              SEND FOR SYSTEM ANALYSIS
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="text-center pb-12 text-gray-600 text-[10px] uppercase tracking-widest"
+    >
+      &copy; 2026 AI NEXUS - High-Performance Intelligent Automation.
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
